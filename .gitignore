@@ -1,0 +1,5 @@
+.DS_Store
+.playwright-cli/
+*.local.html
+private-*.json
+private-*.html
